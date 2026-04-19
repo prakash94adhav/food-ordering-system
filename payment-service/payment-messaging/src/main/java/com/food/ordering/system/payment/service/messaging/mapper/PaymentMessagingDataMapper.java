@@ -1,0 +1,9 @@
+package com.food.ordering.system.payment.service.messaging.mapper;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class PaymentMessagingDataMapper {
+
+
+}
